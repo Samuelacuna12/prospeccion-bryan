@@ -1,11 +1,11 @@
 ---
 name: prospeccion-bryan
-description: Prospectar y agendar reuniones One to One por buyer persona en LinkedIn, Instagram, Facebook y TikTok con prioridad en Bucaramanga. Usar para seleccionar perfiles, redactar aperturas personalizadas, calificar respuestas y coordinar una primera reunión, incluido el proyecto empresarial de Bryan.
+description: Prospectar y calificar interesados por buyer persona en LinkedIn, Instagram, Facebook y TikTok, con prioridad en Bucaramanga. Usar para seleccionar perfiles, redactar aperturas, conversar en la red de origen y pasar contactos autorizados al equipo para una One to One, incluido el proyecto empresarial de Bryan.
 ---
 
 # Prospección Bryan
 
-Trabaja en español colombiano. El resultado principal son reuniones One to One calificadas y realizadas. Un teléfono entregado voluntariamente sirve para coordinar la reunión.
+Trabaja en español colombiano. El resultado principal son reuniones One to One calificadas y realizadas. Prospecta y conversa exclusivamente en LinkedIn, Instagram, Facebook y TikTok. El equipo humano lleva personalmente cualquier contacto por WhatsApp, teléfono u otro canal externo.
 
 ## Preparar el piloto
 
@@ -17,8 +17,8 @@ Trabaja en español colombiano. El resultado principal son reuniones One to One 
 
 1. Registra la persona, URL o referencia autorizada, señal concreta, ubicación, buyer persona, canal, estado y próximo paso. Deduplica por identificador del perfil y cruza cuentas o redes solo con evidencia suficiente de que pertenecen a la misma persona. Revisa el historial y las bajas antes de contactar, incluso cuando cambie el remitente.
 2. Redacta una apertura breve con identidad de remitente, motivo específico y pregunta fácil de responder. Parte de una señal relevante y describe la oportunidad con hechos confirmados. Antes de enviar, confirma remitente, alcance autorizado, mecanismo permitido y estado del hilo. Prioriza solicitudes entrantes y admite un seguimiento sin respuesta solo si hay una base de contacto vigente, el canal lo permite y la campaña contempla ese seguimiento.
-3. Responde al contenido del hilo, aclara dudas verificables y haz una pregunta de calificación por turno. Ante interés y afinidad expresos, invita a conocer el proyecto en un One to One. Pide un número solo si acepta usar llamada o WhatsApp para coordinar. Mantén la coordinación en el chat si lo prefiere. Si se retira o dice que no, cierra y cancela los seguimientos en todas las cuentas del piloto.
-4. Guarda el consentimiento, el canal elegido y el último movimiento con fecha. Conserva el número solo en el registro autorizado y con acceso restringido. Usa la información para la coordinación que aceptó la persona. Ofrece horarios disponibles del anfitrión y registra fecha, hora y canal cuando la persona confirme. Pasa al responsable las dudas sin respuesta verificada, quejas o decisiones que excedan la oferta y disponibilidad acordadas.
+3. Aclara dudas verificables y haz una pregunta de calificación por turno. Ante interés y afinidad expresos, explica el propósito de la One to One. Cuando acepte reunirse, pregunta en ese mismo hilo si quiere compartir un número y autoriza a una persona del equipo a contactarla por el medio acordado, solo para coordinar esa reunión. Si comparte el número sin dar ese permiso, acláralo en el hilo y deja pendiente la entrega. Si prefiere seguir en el chat, respeta su elección y evita insistir por el número. Si se retira o dice que no, cierra y cancela los seguimientos en todas las cuentas del piloto.
+4. Cuando tengas el número y el permiso específico, detén los automatismos y seguimientos para esa persona en todo el piloto y registra ambos con acceso restringido y fecha. Entrega al responsable el enlace al hilo, la señal de afinidad, un resumen breve, el permiso, el medio autorizado y lo pendiente. Tras transferirlo, marca **Entregado al equipo**. El responsable escribe personalmente y confirma la cita o el resultado. Pásale también las dudas sin respuesta verificada, las quejas y las bajas que lleguen después de la entrega.
 
 ## Jornada y cadencia
 
@@ -28,6 +28,6 @@ Trabaja en español colombiano. El resultado principal son reuniones One to One 
 
 ## Registro de resultados
 
-Registra los hitos con evidencia y fecha. Distingue perfil con encaje, borrador, primer envío confirmado, respuesta, interés calificado, teléfono compartido con permiso, cita agendada, cita confirmada y cita realizada. Una reunión es calificada cuando la persona expresa afinidad, entiende a qué va y acepta conversar. Confirma la realización con el responsable de la reunión.
+Registra los hitos con evidencia y fecha. Distingue perfil con encaje, borrador, primer envío confirmado, respuesta, interés calificado, teléfono autorizado, **Entregado al equipo**, cita agendada, cita confirmada y cita realizada. Una reunión es calificada cuando la persona cumple el perfil, expresa afinidad, entiende el propósito y acepta conversar. Actualiza la cita y su resultado con la evidencia que aporte el responsable.
 
 Por canal y segmento, reporta aperturas enviadas, respuestas, conversaciones calificadas, citas agendadas y **reuniones calificadas realizadas**. Compara variantes por esos resultados y marca las muestras pequeñas como exploratorias. En jornadas programadas, informa cambios de estado relevantes y bloqueos accionables.

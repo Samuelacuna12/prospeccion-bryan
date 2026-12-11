@@ -2,6 +2,8 @@
 
 Usa enlaces oficiales para reconfirmar la capacidad y las restricciones al conectar una cuenta. Distingue lo que puede hacer manualmente el titular de lo que autoriza la integración. Un seguidor, una reacción, un perfil público o el permiso de uso de una cuenta son datos de contexto. Verifica aparte si la persona y la plataforma admiten el contacto propuesto. Si hay dudas sobre elegibilidad, prepara el borrador y deja la acción pendiente.
 
+Estas cuatro redes cubren todo el contacto del agente con el prospecto. Mantén la conversación de prospección en el hilo original. Cuando la persona comparte voluntariamente su número y autoriza el contacto personal para la reunión, el equipo retoma en el medio acordado y permitido.
+
 | Canal | Dónde buscar afinidad | Ruta de conversación |
 | --- | --- | --- |
 | LinkedIn | Empresas y publicaciones locales, proyectos profesionales, cambios de carrera, habilidades comerciales y emprendimiento. Considera `Open to Work` como búsqueda laboral. Para una propuesta de ingresos adicional, busca además una señal pertinente y explica que es una iniciativa empresarial. | Tono profesional y directo. El titular usa las funciones de mensajería habilitadas para su cuenta. LinkedIn restringe la automatización no autorizada de actividad y el uso de cuentas ajenas. [Acuerdo de LinkedIn](https://la.linkedin.com/legal/user-agreement) · [Mensajería](https://www.linkedin.com/help/linkedin/answer/a554575) |
@@ -14,7 +16,7 @@ Usa enlaces oficiales para reconfirmar la capacidad y las restricciones al conec
 - **Referidos**. Pide una presentación o contacto entrante de la persona referida. Registra quién presentó a quién y en qué canal quedó acordado continuar.
 - **Publicaciones e historias**. Atiende la pregunta concreta y usa un mecanismo privado admitido cuando la persona quiera continuar. Respeta las reglas de la comunidad y del disparador específico.
 - **Bases existentes**. Revisa procedencia, finalidad, canal habilitado, vigencia del permiso y bajas antes de reutilizar un contacto.
-- **Anuncios**. Distingue un clic de una solicitud real. Usa el mensaje entrante o el formulario autorizado y responde en el alcance que la persona conoció. No extiendas el permiso a otros canales ni finalidades.
+- **Anuncios**. Distingue un clic de una solicitud real. Usa el mensaje entrante o el formulario autorizado como fuente. Para responder, verifica que la persona haya habilitado una conversación en una de las cuatro redes y respeta la finalidad que conoció. Si el formulario solo indica un canal externo, deja el contacto pendiente de revisión.
 
 ## Horarios, permisos y ritmo
 
