@@ -4,6 +4,8 @@
 
 Hombres y mujeres de 18 a 35 años en Colombia, con prioridad en Bucaramanga. Busca interés declarado en mejorar ingresos, desarrollar habilidades de negocio o construir un proyecto propio. Verifica la ubicación en la bio, en una publicación propia o en la conversación. Marca edad pendiente si se desconoce y fuera de rango si se confirma que tiene menos de 18 o más de 35. Descarta un primer contacto si hay indicios de que es menor. Evita estimar la edad por fotos o año de graduación y pedir fecha de nacimiento.
 
+**Rango efectivo por red.** En TikTok busca hombres de 20 a 35 años. En Facebook, personas de 20 a 30 años. En Instagram, de 20 a 35. En LinkedIn se mantiene el rango base de 18 a 35. Verifica también la ubicación y una señal concreta de afinidad con el proyecto.
+
 | Segmento | Señal observable | Pregunta para calificar |
 | --- | --- | --- |
 | Estudiantes que quieren un ingreso compatible | Mencionan que estudian y quieren una actividad compatible con sus horarios. | ¿Qué tipo de proyecto te gustaría explorar mientras estudias? |
