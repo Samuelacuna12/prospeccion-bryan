@@ -10,12 +10,8 @@ Skill de Codex para prospectar y calificar interesados en LinkedIn, Instagram, F
 
 > Usa $prospeccion-bryan en modo borrador. Evalúa dos casos ficticios de Bucaramanga. Laura publicó en LinkedIn que busca un proyecto en paralelo a su empleo. Andrés tiene 680 seguidores en Instagram, aceptó una primera reunión y dejó un número sin aclarar si autoriza que lo contacten. Para cada caso, indica la señal de afinidad y redacta el siguiente mensaje.
 
-## Operación
+## Guías
 
-La ejecución depende de las cuentas y bandejas habilitadas en el entorno remoto, de los mecanismos autorizados por cada plataforma y del registro donde se guardará el seguimiento. En LinkedIn, el titular usa los borradores para contactar desde las funciones habilitadas de su cuenta. Guarda las credenciales y los datos de los prospectos fuera del repositorio.
-
-El agente conversa en el hilo de la red social. Cuando la persona comparte su número voluntariamente y autoriza el contacto personal para la reunión, el agente registra el permiso con acceso restringido, pasa el contexto al responsable y marca **Entregado al equipo**. Desde ahí, el equipo continúa personalmente por el medio autorizado y reporta el resultado. Si la persona prefiere el chat, la conversación sigue allí.
-
-Si vas a programar la jornada, configura el planificador en ese mismo entorno. Usa las 5:00 a. m. de Colombia para preparar la jornada y un intervalo de 15 a 30 minutos para revisar las bandejas habilitadas durante el horario acordado.
-
-Puedes consultar el [buyer persona y las aperturas](references/proyecto-empresarial.md) y las [reglas y vías de contacto por canal](references/canales.md).
+- [Flujo común de operación](references/operacion.md). Evidencia, conversación, permiso, entrega al equipo y medición.
+- [Canales habilitados](references/canales.md). Vías de contacto, restricciones de plataforma y jornada.
+- [Proyecto empresarial de Bryan](references/proyecto-empresarial.md). Siete segmentos, señales de afinidad, aperturas y primera llamada.

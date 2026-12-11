@@ -14,31 +14,37 @@ Hombres y mujeres de 18 a 35 años en Colombia, con prioridad en Bucaramanga. Bu
 | Personas interesadas en liderazgo, desarrollo y formación | Expresan un objetivo concreto de aprender ventas, liderazgo u otra habilidad de negocio. | ¿Qué habilidad te gustaría poner en práctica en un proyecto propio? |
 | Personas que empiezan desde cero y buscan orientación | Dicen que quieren emprender y piden ayuda para definir un primer paso. | ¿Qué te ayudaría a dar el primer paso? |
 
-Un seguimiento, un «me gusta» o una afiliación a un grupo aporta contexto y deja el interés por confirmar.
+## Dónde encontrar señales
+
+- **LinkedIn**. Busca en publicaciones de Bucaramanga expresiones como «proyecto paralelo», «validar una idea» o «busco aliados». Una búsqueda de empleo deja el interés empresarial pendiente.
+- **Instagram y TikTok**. Busca historias, videos o comentarios propios sobre un primer cliente, una marca en construcción o una habilidad que la persona quiere aprender. En Instagram, prioriza perfiles con menos de 1.000 seguidores y considera los de 1.000 a 2.000 cuando haya una señal de afinidad específica.
+- **Facebook**. Revisa aportes en comunidades locales de comercio, universidad o emprendimiento. Prioriza a quien describe un proyecto o pide orientación allí.
+
+Un seguimiento, un «me gusta» o una afiliación a un grupo deja el interés por confirmar. Prioriza la señal específica y reciente frente a etiquetas del perfil como «emprendedor».
 
 ## Qué se ofrece
 
 Un proyecto empresarial para explorar una vía de ingreso adicional y desarrollar un negocio propio, con formación y acompañamiento en habilidades de negocio y una comunidad emprendedora. La primera llamada presenta el modelo específico y permite a la persona decidir si le interesa.
 
-Presenta la invitación como proyecto empresarial desde el inicio. Usa el nombre del remitente y su relación con el proyecto cuando Samuel los confirme. Quedan por confirmar el nombre oficial del proyecto, la actividad que genera ingresos, el funcionamiento de cualquier remuneración, los costos y otros requisitos. Evita presentarlo como vacante o empleo y evita prometer ganancias, gratuidad, flexibilidad o plazos sin respaldo.
+Presenta la invitación como proyecto empresarial desde el inicio. Usa el nombre y la relación verificada del remitente. Confirma con Samuel el nombre oficial del proyecto, la actividad que genera ingresos, la remuneración, los costos y los requisitos antes de comunicarlos. Responde lo que la persona pregunte con información comprobada, incluso si todavía no ha aceptado la primera llamada.
 
 ## Aperturas de ejemplo
 
-Reemplaza cada campo entre corchetes con un hecho verificado. Úsalas como borradores según la señal, el canal habilitado y el origen de la conversación.
+Reemplaza los campos con hechos comprobados. Cuando haya un hilo abierto, retoma la pregunta o el tema que la persona planteó.
 
-- **LinkedIn.** «Hola, [nombre]. Vi que estás [hecho publicado sobre su proyecto u objetivo]. Soy [remitente]. Estoy compartiendo un proyecto empresarial para desarrollar negocio propio con formación y acompañamiento. ¿Te interesa explorar una vía de ingreso adicional por esa línea?»
-- **Instagram.** «Hola, [nombre]. Me llamó la atención tu historia sobre [tema que publicó]. Soy [remitente]. Te escribo por un proyecto empresarial para explorar un ingreso adicional mientras aprendes habilidades de negocio. ¿Es algo que te interesa mirar?»
-- **Facebook.** «Hola, [nombre]. Leí tu comentario en [grupo o publicación] sobre [tema]. Soy [remitente]. Estoy compartiendo un proyecto empresarial con formación y comunidad para gente que quiere montar algo propio. ¿Eso se parece a lo que estás buscando?»
-- **TikTok.** «Hola, [nombre]. Vi lo que comentaste sobre [tema] en [video]. Soy [remitente]. Estoy compartiendo un proyecto empresarial para explorar un ingreso adicional. ¿Te interesa la idea de aprender a montar algo propio?»
+- **LinkedIn**. «Hola, [nombre]. Soy [remitente]. Vi que estás explorando [proyecto]. ¿Te interesaría conocer una opción de negocio propio para explorar un ingreso adicional?»
+- **Instagram**. «Hola, [nombre]. Soy [remitente]. Vi tu historia sobre [idea en marcha]. Estoy compartiendo un proyecto empresarial con formación. ¿Te interesa aprender a montar algo propio?»
+- **Facebook**. «Hola, [nombre]. Soy [remitente]. Leí tu comentario sobre [reto concreto]. ¿Te interesa conocer un proyecto para emprender con formación y acompañamiento?»
+- **TikTok**. «Hola, [nombre]. Soy [remitente]. Vi tu video sobre [primer paso]. ¿Te interesaría explorar un negocio propio como actividad adicional?»
 
-Adapta el motivo al origen. Si la persona respondió una publicación o historia propia, retoma su pregunta concreta. En anuncios, confirma qué pidió saber sobre [anuncio o formulario] y conserva el alcance del permiso de contacto. Con referidos, pide una presentación o usa el contacto si la persona autorizó ese canal. Menciona a [referente] solo si tienes permiso. Con listas existentes, revisa origen, permiso para ese canal, historial y bajas antes de tratar cada registro como contactable.
+## Respuestas y primera llamada
 
-## De una respuesta a una One to One realizada
+| Si pregunta | Respuesta de ejemplo |
+| --- | --- |
+| ¿De qué se trata? | «Es un proyecto empresarial para explorar una vía de ingreso adicional con formación y acompañamiento. ¿Qué te gustaría aclarar primero?» |
+| ¿Es una oferta de empleo? | «Es una invitación a evaluar un negocio propio. ¿Estás buscando explorar un proyecto así?» |
+| ¿Cuánto cuesta? | «El costo es importante para decidir. Confirmo las condiciones vigentes con el equipo y te las aclaro por aquí». Incluye los datos si ya se confirmaron. |
+| ¿Cuánto se gana? | Responde con las actividades y condiciones comprobadas. Si el ingreso depende del resultado, explícalo sin prometer una cifra ni un plazo. |
+| Ya tengo un proyecto | «Vi que estás trabajando en [proyecto]. ¿Qué tendría que aportar una actividad adicional para que te interese evaluarla?» |
 
-1. **Califica en conversación.** Haz una pregunta por turno. Por ejemplo, «¿Qué te gustaría conseguir con un proyecto propio en este momento?» o «¿Buscas aprender primero o ya tienes una idea que quieras poner a prueba?». Registra afinidad declarada, sin deducir urgencia, ingresos ni capacidad de pago.
-2. **Explica el propósito y confirma interés.** «En la reunión, una persona del equipo te explica cómo funciona el proyecto y tú ves si te encaja. ¿Te gustaría que la coordinemos?». Si la persona pregunta antes por la empresa, la actividad, la remuneración, los costos o las condiciones, dale la información confirmada. Si falta una respuesta, consulta a Samuel y retoma cuando puedas aclararla.
-3. **Pide permiso en el mismo hilo.** Si acepta reunirse y acuerdan otro medio, «Si te queda cómodo, ¿nos compartes tu número y nos autorizas a que una persona del equipo te escriba personalmente por [medio acordado] para coordinar esta reunión?». Si ya dejó el número sin dar permiso, aclara en el hilo el medio y el permiso para ese contacto. Si quiere seguir en el chat, continúa ahí y evita insistir por el número.
-4. **Entrega el contacto al equipo.** Cuando la persona comparta el número y autorice el contacto personal, guarda la evidencia en el registro restringido y pasa al responsable el contexto necesario. Marca **Entregado al equipo** y detén los automatismos y seguimientos de esa persona. El equipo retoma personalmente en el medio acordado y permitido.
-5. **Registra la cita y el resultado.** La One to One queda calificada cuando la persona cumple el perfil, declara afinidad, entiende el propósito y acepta reunirse. Si falta confirmar una condición del público, deja la calificación pendiente. Registra fecha, hora, canal y resultado con evidencia del responsable. El indicador principal es **One to Ones calificadas y realizadas**. Lleva por separado conversaciones, teléfonos autorizados, contactos transferidos, citas confirmadas, reprogramaciones y ausencias.
-
-Escala a Samuel las dudas de oferta o identidad que sigan abiertas, las negociaciones sobre costos y condiciones, los reclamos, las solicitudes de tratamiento de datos y los casos donde la persona tome el mensaje por una oferta laboral. Si rechaza la propuesta o pide la baja, cierra el contacto y detén el seguimiento.
+Cuando el perfil encaje y la persona quiera conocer el proyecto, ofrece la primera llamada. «En la primera llamada, alguien del equipo te explica cómo funciona el proyecto y qué implica ponerlo en marcha. ¿Te gustaría que coordinemos ese espacio?». Aplica el [flujo de permiso, entrega y registro](operacion.md) si acepta. Una One to One cuenta como calificada y realizada cuando hay evidencia del perfil, de su interés y de que el encuentro ocurrió.
